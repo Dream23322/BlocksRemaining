@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "blocksremaining",
+  "version": "${version}",
+  "name": "BlocksRemaining",
+  "description": "A configurable block counter HUD for OneClient 1.8.9.",
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "entrypoints": { "client": ["com.blocksremaining.BlocksRemaining"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "1.8.9", "oneconfigv1": ">=1.11.2", "java": ">=25" }
+}
