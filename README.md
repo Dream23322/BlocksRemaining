@@ -40,7 +40,7 @@ git tag v1.1.0
 git push origin v1.1.0
 ```
 
-A release can also be republished from the Actions tab with **Release → Run workflow** by supplying an existing tag.
+A release can also be republished from the Actions tab with **Release → Run workflow** by supplying an existing tag. Each release includes a `SHA256SUMS.txt` file for verifying downloaded JARs.
 
 ## Testing limits
 
